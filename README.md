@@ -1,5 +1,5 @@
 # Finance Tracker
-
+A hackathon project ! 
 A robust CLI-based finance tracking system to manage income, expenses, budgets, and recurring transactions.
 
 ## Features
